@@ -1,0 +1,5 @@
+So I made the switch to react, and plan to integrate tailwind CSS in the near future. I figured that, if the purpose was for me to learn, then  it makes the most sense to make the switch. And I'm glad that I did. 
+
+React is just so much better. Its component/hook based framework, makes things so much more intuitive and structured than vanilla JS. Once I entered the world of react, I immediately saw how this makes apps and UIs scaleable. At the same time, it was easy to learn. 
+
+So I got to rebuilding. Created a new branch for react integration, and got to work. I've made pretty good progress so far - completing the initial features - displaying the menu, adding things to cart, displaying the cart, etc. I still have to handle order submission, order fulfillment, and handle the merchant-side logic. 
